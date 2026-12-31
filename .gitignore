@@ -151,6 +151,7 @@ dist
 ## Custom
 tmp/
 .vscode
+.idea/
 secret/
 src/dev/
 
